@@ -1,3 +1,14 @@
 node_modules/
 .env
 .DS_Store
+# Dependencias
+node_modules/
+
+# Entornos
+.env
+
+# Firebase keys
+backend/config/firebase-service-account.json
+
+# Archivos del sistema
+.DS_Store
